@@ -2,3 +2,7 @@
 
 /* Version 1.1: portrait framing */
 .hero-grid .portrait img{object-position:50% 77%}.about .photo img{object-position:50% 50%}
+
+/* V1.2 lifestyle photography */
+.photo img.stock-photo{object-fit:cover;object-position:center 45%;filter:saturate(.88) contrast(1.04)}
+.stock-note{font-size:.75rem;opacity:.8;margin:1rem 0}

@@ -20,3 +20,6 @@ The initial design uses local abstract illustrations rather than external stock 
 
 ## Version 1.1
 Daniel’s supplied WebP portraits replace the hero and About placeholders. Other imagery remains unchanged. Review photo framing and authorization before publishing.
+
+## V1.2
+Five lifestyle placeholders now reference remote Pexels photographs. Internet access is required; local originals remain as backup. See PHOTO-CREDITS.md. Daniel portraits unchanged.
