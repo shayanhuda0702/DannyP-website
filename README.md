@@ -17,3 +17,6 @@ Open this folder in VS Code, install Live Server if needed, then right-click ind
 5. Do not publish the draft privacy notice or unverified claims as final. No nationwide licensing claim is included.
 
 The initial design uses local abstract illustrations rather than external stock photography. Bold entrance, scroll reveal and marquee motion are implemented; scroll parallax is intentionally omitted in this version to keep form interaction stable. Reduced-motion preferences are respected.
+
+## Version 1.1
+Daniel’s supplied WebP portraits replace the hero and About placeholders. Other imagery remains unchanged. Review photo framing and authorization before publishing.
