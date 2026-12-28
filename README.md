@@ -23,3 +23,6 @@ Daniel’s supplied WebP portraits replace the hero and About placeholders. Othe
 
 ## V1.2
 Five lifestyle placeholders now reference remote Pexels photographs. Internet access is required; local originals remain as backup. See PHOTO-CREDITS.md. Daniel portraits unchanged.
+
+## V1.3
+Removed named agency affiliation from navigation, About, FAQ, footer and SEO metadata. Existing Tally form and routing remain unchanged; review external form branding and required disclosures before publication.
